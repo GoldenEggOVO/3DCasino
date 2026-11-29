@@ -68,6 +68,7 @@ Players can join with a vanilla client. The JAR includes the optional artwork pa
 - [Look up a machine, its controls and game ID](docs/playing.md)
 - [Set up a server, commands and permissions](docs/server.md)
 - [Customize textures and host the resource pack](docs/resource-pack.md)
+- [Changelog](docs/changelog.md)
 - [Build from source and find the code](docs/development.md)
 
 Code is licensed under [GPL-3.0-or-later](LICENSE). See [licenses and credits](docs/credits.md) for artwork, audio and bundled libraries.

@@ -68,6 +68,7 @@
 - [查机台玩法和创建 ID](docs/playing.zh-CN.md)
 - [配置服务端、命令与权限](docs/server.zh-CN.md)
 - [替换贴图与分发资源包](docs/resource-pack.zh-CN.md)
+- [更新日志](docs/changelog.zh-CN.md)
 - [从源码构建与查找代码](docs/development.zh-CN.md)
 
 代码采用 [GPL-3.0-or-later](LICENSE)。美术、音效与第三方库的授权见[许可与署名](docs/credits.zh-CN.md)。
