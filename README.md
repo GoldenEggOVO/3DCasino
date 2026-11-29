@@ -1,4 +1,5 @@
-<h1 align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></h1>
+<a name="3dcasino"></a>
+<p align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></p>
 
 <p align="center">
   <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github-releases.png" width="172" alt="Download 3DCasino 1.0.0 on GitHub"></a>
@@ -8,11 +9,13 @@
 
 Place **12 playable arcade and casino machines** in your Minecraft world. Drop a ball through Plinko, guide a penguin across the river or play Blackjack using the controls on the cabinet.
 
-## <img src="docs/images/icon.png" width="28" alt=""> Explore the arcade floor
+<p align="center"><img src="docs/images/arcade-divider.png" width="320" alt=""></p>
+
+### <img src="docs/images/icon.png" width="28" alt=""> Explore the arcade floor
 
 Click the controls on a machine to play. Sneak and right-click it to open settings. Each player starts with a stake of **0**. Positive stakes require Vault and an economy provider.
 
-### <img src="docs/images/readme/reels.png" width="28" alt=""> Reels, wheels and pins
+#### <img src="docs/images/readme/reels.png" width="28" alt=""> Reels, wheels and pins
 
 Spin the three reels on Slots, or drop a ball through twelve rows of pins on Plinko. On Money Wheel you pick a number before the spin. Wheel of Fortune also belongs to this group.
 
@@ -22,7 +25,7 @@ Spin the three reels on Slots, or drop a ball through twelve rows of pins on Pli
   <br><em>Slots · Plinko · resource-pack models</em>
 </p>
 
-### <img src="docs/images/readme/cards.png" width="28" alt=""> Cards and numbers
+#### <img src="docs/images/readme/cards.png" width="28" alt=""> Cards and numbers
 
 Hit, stand or double at the Blackjack table. In Keno, mark up to ten numbers before the draw. HiLo lets you set a threshold and guess which side the roll will land on.
 
@@ -32,7 +35,7 @@ Hit, stand or double at the Blackjack table. In Keno, mark up to ten numbers bef
   <br><em>Blackjack · Keno · resource-pack models</em>
 </p>
 
-### <img src="docs/images/readme/penguin.png" width="28" alt=""> Races and risk-taking
+#### <img src="docs/images/readme/penguin.png" width="28" alt=""> Races and risk-taking
 
 After each safe step in Penguin Cross, collect or keep going. In Duck Race, pick a duck and watch the lanes to see which one finishes first. This group also includes Dragon Tower, Mines and Crash.
 
@@ -48,7 +51,7 @@ After each safe step in Penguin Cross, collect or keep going. In Duck Race, pick
 
 <a name="install"></a>
 
-## <img src="docs/images/readme/install.png" width="28" alt=""> Quick start
+### <img src="docs/images/readme/install.png" width="28" alt=""> Quick start
 
 Use **Java 25** and a supported Minecraft 26.x build of Paper, Purpur, Spigot, CraftBukkit or Folia. Check the [tested versions](docs/server.md#compatibility) for your server.
 
@@ -58,7 +61,9 @@ Use **Java 25** and a supported Minecraft 26.x build of Paper, Purpur, Spigot, C
 
 Players can join with a vanilla client. The JAR includes the optional artwork pack. With CraftEngine installed, the default setup adds the artwork to its unified pack.
 
-## <img src="docs/images/readme/guide.png" width="28" alt=""> Documentation
+<p align="center"><img src="docs/images/arcade-divider.png" width="320" alt=""></p>
+
+### <img src="docs/images/readme/guide.png" width="28" alt=""> Documentation
 
 - [Look up a machine, its controls and game ID](docs/playing.md)
 - [Set up a server, commands and permissions](docs/server.md)
