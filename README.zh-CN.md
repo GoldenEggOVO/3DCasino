@@ -1,5 +1,4 @@
-<p align="center"><img src="docs/images/icon.png" width="96" alt=""></p>
-<h1 align="center">3DCasino</h1>
+<h1 align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></h1>
 
 <p align="center"><a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0">下载 1.0.0</a> · <a href="docs/playing.zh-CN.md">玩家指南</a> · <a href="docs/server.zh-CN.md">服主指南</a> · <a href="README.md">English</a></p>
 
@@ -11,7 +10,7 @@
   <br><em>老虎机与弹珠机 · 资源包模型预览</em>
 </p>
 
-## 可以玩哪些机台
+## <img src="docs/images/icon.png" width="24" height="24" alt=""> 可以玩哪些机台
 
 | 类型 | 机台 |
 | --- | --- |
@@ -20,6 +19,8 @@
 | 竞速与闯关 | 赛鸭、企鹅过河、龙塔、扫雷、爆点 |
 
 直接点击机台上的按钮游玩。潜行并右键机台可以打开设置，每位玩家的起始金额都是 **0**。服务器若开放正金额玩法，需要安装 Vault 并接入经济插件。
+
+<p align="center"><img src="docs/images/arcade-divider.png" width="320" alt=""></p>
 
 ## 快速开始
 

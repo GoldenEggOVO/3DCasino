@@ -1,5 +1,4 @@
-<p align="center"><img src="docs/images/icon.png" width="96" alt=""></p>
-<h1 align="center">3DCasino</h1>
+<h1 align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></h1>
 
 <p align="center"><a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0">Download 1.0.0</a> · <a href="docs/playing.md">Player guide</a> · <a href="docs/server.md">Server guide</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
@@ -11,7 +10,7 @@ Place **12 playable arcade and casino machines** in your Minecraft world. Drop a
   <br><em>Slots and Plinko · resource-pack model previews</em>
 </p>
 
-## On the arcade floor
+## <img src="docs/images/icon.png" width="24" height="24" alt=""> On the arcade floor
 
 | Type | Machines |
 | --- | --- |
@@ -20,6 +19,8 @@ Place **12 playable arcade and casino machines** in your Minecraft world. Drop a
 | Races and risk-taking | Duck Race, Penguin Cross, Dragon Tower, Mines, Crash |
 
 Play using the buttons on the machine. Sneak and right-click to open its settings. Each player starts with a stake of **0**. Servers that enable positive stakes need Vault and an economy provider.
+
+<p align="center"><img src="docs/images/arcade-divider.png" width="320" alt=""></p>
 
 ## Quick start
 
