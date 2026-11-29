@@ -4,7 +4,7 @@
 <p align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></p>
 
 <p align="center">
-  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github.png" width="118" alt="Download 3DCasino 1.0.0 on GitHub"></a>
+  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github.png" width="110" alt="Download 3DCasino 1.0.0 on GitHub"></a>
   <a href="docs/changelog.md"><img src="docs/images/readme/changelog.png" width="154" alt="Read the changelog"></a>
   <a href="docs/playing.md"><img src="docs/images/readme/player-guide.png" width="178" alt="Player guide"></a>
   <a href="docs/server.md"><img src="docs/images/readme/server-guide.png" width="178" alt="Server guide"></a>

@@ -4,7 +4,7 @@
 <p align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></p>
 
 <p align="center">
-  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github.png" width="118" alt="在 GitHub 下载 3DCasino 1.0.0"></a>
+  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github.png" width="110" alt="在 GitHub 下载 3DCasino 1.0.0"></a>
   <a href="docs/changelog.zh-CN.md"><img src="docs/images/readme/changelog.png" width="154" alt="查看更新日志"></a>
   <a href="docs/playing.zh-CN.md"><img src="docs/images/readme/player-guide.png" width="178" alt="玩家指南"></a>
   <a href="docs/server.zh-CN.md"><img src="docs/images/readme/server-guide.png" width="178" alt="服主指南"></a>
