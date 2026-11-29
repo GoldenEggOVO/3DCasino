@@ -1,11 +1,15 @@
+<p align="center"><a href="README.zh-CN.md" lang="zh-CN">简体中文</a></p>
+
 <a name="3dcasino"></a>
 <p align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></p>
 
 <p align="center">
-  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github-releases.png" width="172" alt="Download 3DCasino 1.0.0 on GitHub"></a>
+  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github.png" width="118" alt="Download 3DCasino 1.0.0 on GitHub"></a>
+  <a href="docs/changelog.md"><img src="docs/images/readme/changelog.png" width="154" alt="Read the changelog"></a>
+  <a href="docs/playing.md"><img src="docs/images/readme/player-guide.png" width="178" alt="Player guide"></a>
+  <a href="docs/server.md"><img src="docs/images/readme/server-guide.png" width="178" alt="Server guide"></a>
+  <a href="https://ko-fi.com/goldeneggovo"><img src="docs/images/readme/ko-fi.png" width="100" alt="Support GoldenEggOVO on Ko-fi"></a>
 </p>
-
-<p align="center"><a href="#install">Install</a> · <a href="docs/playing.md">Player guide</a> · <a href="docs/server.md">Server guide</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 Place **12 playable arcade and casino machines** in your Minecraft world. Drop a ball through Plinko, guide a penguin across the river or play Blackjack using the controls on the cabinet.
 

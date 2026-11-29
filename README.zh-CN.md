@@ -1,11 +1,15 @@
+<p align="center"><a href="README.md" lang="en">English</a></p>
+
 <a name="3dcasino"></a>
 <p align="center"><img src="docs/images/arcade-marquee.png" width="864" alt="3DCasino"></p>
 
 <p align="center">
-  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github-releases.png" width="172" alt="在 GitHub 下载 3DCasino 1.0.0"></a>
+  <a href="https://github.com/GoldenEggOVO/3DCasino/releases/tag/v1.0.0"><img src="docs/images/readme/github.png" width="118" alt="在 GitHub 下载 3DCasino 1.0.0"></a>
+  <a href="docs/changelog.zh-CN.md"><img src="docs/images/readme/changelog.png" width="154" alt="查看更新日志"></a>
+  <a href="docs/playing.zh-CN.md"><img src="docs/images/readme/player-guide.png" width="178" alt="玩家指南"></a>
+  <a href="docs/server.zh-CN.md"><img src="docs/images/readme/server-guide.png" width="178" alt="服主指南"></a>
+  <a href="https://ko-fi.com/goldeneggovo"><img src="docs/images/readme/ko-fi.png" width="100" alt="在 Ko-fi 支持 GoldenEggOVO"></a>
 </p>
-
-<p align="center"><a href="#install">安装</a> · <a href="docs/playing.zh-CN.md">玩家指南</a> · <a href="docs/server.zh-CN.md">服主指南</a> · <a href="README.md">English</a></p>
 
 在 Minecraft 世界里摆放 **12 种可玩的街机与赌场机台**。让弹珠穿过钉阵落槽，带企鹅一步步过河，或在 21 点机台前决定要牌还是停牌。
 
